@@ -1,5 +1,9 @@
 # Info
 
+## Health
+
+Health does not regenerate. Health is set to 60 when a bot is spawned and bullets damage bots by 7 points. 
+
 ## Map Data
 
 Participants are granted access to the GridManager.cells dictionary which contains information and possible positions of the map. The GridManager dynamically generates the grid during runtime allowing for different combinations of the map. Read more in the GridManager wiki page and cell page.

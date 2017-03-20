@@ -9,6 +9,16 @@ This class contains essential movements such as moving and interacting.
 
 Your bot class should call this method upon Awake. **soldierName** is the name your bots will be given.
 
+## Enemy Spawn Location and Spawn Location
+
+´Vector3 enemySpawnLocation´
+
+**enemySpawnLocation** is the center of the spawn box for the enemy team. It is also the location of the enemy flag if it is untouched.
+
+'Vector3 spawnLocation'
+
+**spawnLocation** is the center of the spawn box for the team of this bot. It is also the location of the team flag if it is untouched.
+
 ## Soldiers In Sight
 
 `List<IAgent> soldierInSight`
@@ -26,6 +36,12 @@ Your bot class should call this method upon Awake. **soldierName** is the name y
 All flags are grabbed automatically as long as they are visible, belong to the enemy team, and are within range.
 
 **Warning:** The list is not sorted based on any properties.
+
+## Shoot
+
+`void Shoot()´
+
+Calls the shoot method on the weapon class on the gun object. 
 
 ## Look At
 

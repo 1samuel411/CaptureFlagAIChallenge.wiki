@@ -2,7 +2,7 @@
 
 ## Map Data
 
-Participants are granted access to the GridManager.cells dictionary which contains information and possible positions of the map. Read more in the GridManager wiki page and cell page.
+Participants are granted access to the GridManager.cells dictionary which contains information and possible positions of the map. The GridManager dynamically generates the grid during runtime allowing for different combinations of the map. Read more in the GridManager wiki page and cell page.
 
 Dynamic objects such as flags and soldiers are only available to the bot through their vision cone which extends 70 degrees in front of the bot. Read more in the SoldierWrapper wiki page.
 

@@ -1,6 +1,8 @@
 # Info
 Here I have some random bits of info that might help you
 
+The map is subject to change.
+
 ## Points / Win Cases
 
 There are two possibilities of winning:
@@ -9,7 +11,9 @@ There are two possibilities of winning:
 
 ## Match Lengths and Judging
 
-Matches last 2 minutes.
+Matches last a maximum of 2 minutes before a draw is concluded.
+
+Three different tournaments will occur with team sizes set at 1v1, 2v2, and 4v4.
 
 During judging your bots will go through a single-elimination tournament. [More Info](https://www.wikiwand.com/en/Single-elimination_tournament)
 

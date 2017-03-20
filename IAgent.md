@@ -33,6 +33,29 @@ This method is used in the Bullet class and it's use is prohibited.
 `Transform GetFlagHolder()`
 Returns the Transform of the flag holder object in the spine2 object of the soldier which will be used as the parent of the flag once grabbed.
 
-## DropFlag
+## Drop Flag
 
-`void DropFlag();`
+`void DropFlag()`
+Drops the flag for the Agent. This can **only** be used if the agent belongs to you.
+
+## Grab Flag
+
+`void GrabFlag(IGrabable flag)`
+Grabs the specified flag.
+
+## Has Flag
+
+`bool HasFlag()`
+Returns whether or not this agent has a flag.
+
+## Get Flag
+
+'Transform GetFlag()'
+Returns the Flag trasnform, **if** it exists, otherwise null will be returned.
+
+** Modifying the flag's postion or other similar attributes is not allowed **
+
+## Is Dead
+
+'bool IsDead()'
+Returns true if this agent's health is less than or equal to 0.

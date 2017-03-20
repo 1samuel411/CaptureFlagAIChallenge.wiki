@@ -1,0 +1,27 @@
+# Info
+Here I have some random bits of info that might help you
+
+## Points / Win Cases
+
+There are two possibilities of winning:
+1. A flag is in the spawn box of another team
+2. All bots in a team are dead
+
+## Flags
+
+Flags are automatically grabbed by the SoldierWrapper class if they are within range and belong to the enemy team.
+
+## Navigation
+
+I have a NavAgentExample class built that uses a simple A* algorithm for movement. 
+
+Setting the targetCell will regenerate the path. 
+
+The first Cell in the pathGenerated list will be closest as they are removed when you approach close enough.
+
+
+You can make your own navigation systems but refer to the rules for more information.
+
+## Bullets
+
+Bullets are rigidbody projectiles with continuous collision detection. Upon impact a bullet hole or blood is spawned accordingly.

@@ -11,11 +11,11 @@ Your bot class should call this method upon Awake. **soldierName** is the name y
 
 ## Enemy Spawn Location and Spawn Location
 
-´Vector3 enemySpawnLocation´
+`Vector3 enemySpawnLocation`
 
 **enemySpawnLocation** is the center of the spawn box for the enemy team. It is also the location of the enemy flag if it is untouched.
 
-'Vector3 spawnLocation'
+`Vector3 spawnLocation`
 
 **spawnLocation** is the center of the spawn box for the team of this bot. It is also the location of the team flag if it is untouched.
 
@@ -39,7 +39,7 @@ All flags are grabbed automatically as long as they are visible, belong to the e
 
 ## Shoot
 
-`void Shoot()´
+`void Shoot()`
 
 Calls the shoot method on the weapon class on the gun object. 
 

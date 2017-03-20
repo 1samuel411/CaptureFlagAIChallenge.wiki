@@ -1,0 +1,1 @@
+The Capture the Flag AI Challenge Wiki will go over classes that you will use

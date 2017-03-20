@@ -3,6 +3,12 @@ Here I have some random bits of info that might help you
 
 The map is subject to change.
 
+## Map Data
+
+Participants are granted access to the GridManager.cells dictionary which contains information and possible positions of the map. Read more in the GridManager wiki page and cell page.
+
+Dynamic objects such as flags and soldiers are only available to the bot through their vision cone which extends 70 degrees in front of the bot. Read more in the SoldierWrapper wiki page.
+
 ## Points / Win Cases
 
 There are two possibilities of winning:

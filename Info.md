@@ -7,6 +7,12 @@ There are two possibilities of winning:
 1. A flag is in the spawn box of another team
 2. All bots in a team are dead
 
+# Match Lengths and Judging
+
+Matches last 2 minutes.
+
+During judging your bots will go through a single-elimination tournament. [More Info](https://www.wikiwand.com/en/Single-elimination_tournament)
+
 ## Flags
 
 Flags are automatically grabbed by the SoldierWrapper class if they are within range and belong to the enemy team.

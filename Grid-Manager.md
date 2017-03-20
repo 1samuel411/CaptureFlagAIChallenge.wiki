@@ -33,7 +33,7 @@ Cells are stored in a Dictionary with key types as a Vector2 which represent the
 **position** will only take the x and z value to find a cell.
 
 
-** availableOnly** determines if the Cell needs to be available otherwise it will look for the next closest available cell.
+**availableOnly** determines if the Cell needs to be available otherwise it will look for the next closest available cell.
 
 Returns the closest cell based on the position provided.
 

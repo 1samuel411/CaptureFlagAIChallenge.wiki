@@ -1,7 +1,4 @@
 # Info
-Here I have some random bits of info that might help you
-
-The map is subject to change.
 
 ## Map Data
 

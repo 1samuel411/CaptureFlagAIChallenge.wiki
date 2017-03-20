@@ -53,7 +53,7 @@ Returns whether or not this agent has a flag.
 'Transform GetFlag()'
 Returns the Flag trasnform, **if** it exists, otherwise null will be returned.
 
-** Modifying the flag's postion or other similar attributes is not allowed **
+**Modifying the flag's postion or other similar attributes is not allowed**
 
 ## Is Dead
 

@@ -7,7 +7,7 @@ There are two possibilities of winning:
 1. A flag is in the spawn box of another team
 2. All bots in a team are dead
 
-# Match Lengths and Judging
+## Match Lengths and Judging
 
 Matches last 2 minutes.
 

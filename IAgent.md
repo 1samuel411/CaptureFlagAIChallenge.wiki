@@ -8,7 +8,7 @@ The Agent interface is used to give you information about an agent.
 
 Returns the team that the agent belongs to.
 
-## Get Animation Controller **Prohibited**
+## Get Animation Controller (**Prohibited**)
 
 `AnimationController GetAnimationController()`
 Returns the animation controller class who's use is **prohibited**
@@ -23,7 +23,7 @@ Returns the current amount of health the agent has.
 `int GetMaxHealth()`
 Returns the max amount of health the agent has.
 
-## Damage **Prohibited**
+## Damage (**Prohibited**)
 
 `int Damage(int damage, Vector3 damagerLocation)`
 This method is used in the Bullet class and it's use is prohibited.

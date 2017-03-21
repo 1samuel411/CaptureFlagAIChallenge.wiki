@@ -37,6 +37,19 @@ All flags are grabbed automatically as long as they are visible, belong to the e
 
 **Warning:** The list is not sorted based on any properties.
 
+## Raycast
+
+`RaycastHit Raycast(Vector3 direction)`
+
+`RaycastHit Raycast(Vector3 direction, float length)`
+
+`RaycastHit Raycast(Vector3 direction, float length, LayerMask layerMask)`
+
+Casts a ray in the direction from the soldier. Returns a RaycastHit.transform null if the direction is out of the view cone, or if no object is hit.
+
+### Checking hit
+`if(Raycast(Vector3.forward).transform)`
+
 ## Shoot
 
 `void Shoot()`

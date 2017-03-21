@@ -37,6 +37,12 @@ All flags are grabbed automatically as long as they are visible, belong to the e
 
 **Warning:** The list is not sorted based on any properties.
 
+## Get Team Soldiers
+
+`List<SoldierWrapper> GetTeamSoldiers()`
+
+Returns a list of soldiers on your team.
+
 ## Raycast
 
 `RaycastHit Raycast(Vector3 direction)`
